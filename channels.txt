@@ -1,0 +1,11 @@
+# The YouTube channels Rerun plays, one per line. Paste a link or an @handle.
+#
+#   @SomeChannel
+#   https://www.youtube.com/@SomeChannel
+#   @SomeChannel 50        <- its latest 50 videos instead of the usual number
+#
+# How many of the latest videos to take from each channel:
+latest: 20
+
+# Your channels:
+
